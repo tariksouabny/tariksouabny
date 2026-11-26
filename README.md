@@ -2,7 +2,7 @@
 
 Math & CS at the University of Pennsylvania
 
-Interested in topology, statistics, and using math to understand investing.
+Research in data, statistics, and the mathematical sciences.
 
 ## Currently building
 
