@@ -18,6 +18,14 @@ I’ve added configurable analysis windows, data caching, a command-line interfa
 
 ## Completed research projects
 
+### Vessel-Passage Energy Estimation
+
+A Python research project on how much underwater acoustic energy a controlled vessel passage adds to a recording.
+
+I assembled 15-minute, 25-band windows from South African hydrophone measurements and compared Ridge regression with non-negative matrix factorization using grouped validation. Training Ridge on recorded passages reduced held-out RMSE by **40%**, from **0.250 to 0.150** across 142 controlled mixtures. I also evaluated the frozen model on 1,910 windows from four held-out recorders and documented its sensitivity to recording gaps in a whitepaper.
+
+![Share RMSE across evaluation sets and the effect of spreading the same passage energy over more minutes](assets/vessel-passage-benchmarks.png)
+
 ### [Zero-GC FIX Parser](https://github.com/tariksouabny/zerogc_fixparser)
 
 Parsing financial messages while reusing memory using Java.
