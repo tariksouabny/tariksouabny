@@ -1,4 +1,4 @@
-# 🙡 TJ Souabny 🙢
+#  TJ Souabny 
 
 Math & CS at the University of Pennsylvania
 
