@@ -18,7 +18,7 @@ I’ve added configurable analysis windows, data caching, a command-line interfa
 
 ## Completed research projects
 
-### Vessel-Passage Energy Estimation
+### [Vessel-Passage Energy Estimation](https://github.com/tariksouabny/southafrica)
 
 A Python research project on how much underwater acoustic energy a controlled vessel passage adds to a recording.
 
